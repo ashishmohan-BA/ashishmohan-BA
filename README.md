@@ -20,18 +20,18 @@ I turn complex operational, financial and clinical data into reliable KPIs, acti
 
 ## Featured portfolio
 
-**Flagship AI project:** [Customer Churn Prediction & Retention Intelligence](https://github.com/ashishmohan-BA/github.com-ashishmohan-BA/tree/main/21-ai-customer-churn) — real public UCI dataset (3,150 customers), model selection, holdout evaluation, explainability and interactive Streamlit dashboard.
+**Flagship AI project:** [Customer Churn Prediction & Retention Intelligence](https://github.com/ashishmohan-BA/business-intelligence-portfolio/tree/main/21-ai-customer-churn) — real public UCI dataset (3,150 customers), model selection, holdout evaluation, explainability and interactive Streamlit dashboard.
 
-[Explore all 21 analytics projects](https://github.com/ashishmohan-BA/github.com-ashishmohan-BA)
+[Explore all 21 analytics projects](https://github.com/ashishmohan-BA/business-intelligence-portfolio)
 
 | Project | Demonstrated capabilities |
 |---|---|
-| [Healthcare Operations Scorecard](https://github.com/ashishmohan-BA/github.com-ashishmohan-BA/tree/main/01-healthcare-operations) | Clinical KPIs, SQL, DAX |
-| [CRM vs Warehouse Reconciliation](https://github.com/ashishmohan-BA/github.com-ashishmohan-BA/tree/main/07-source-reconciliation) | Data quality, exception reporting |
-| [Marketing ROI & Multi-Touch Attribution](https://github.com/ashishmohan-BA/github.com-ashishmohan-BA/tree/main/05-marketing-attribution) | SQL window functions, deduplication |
-| [Dimensional Warehouse & dbt Design](https://github.com/ashishmohan-BA/github.com-ashishmohan-BA/tree/main/13-dimensional-model) | Star schema, model testing |
-| [Patient No-Show Risk](https://github.com/ashishmohan-BA/github.com-ashishmohan-BA/tree/main/03-patient-no-show) | Python, classification, model evaluation |
-| [Incremental ELT & Late Arriving Data](https://github.com/ashishmohan-BA/github.com-ashishmohan-BA/tree/main/14-incremental-elt) | Upserts, staging, idempotence |
+| [Healthcare Operations Scorecard](https://github.com/ashishmohan-BA/business-intelligence-portfolio/tree/main/01-healthcare-operations) | Clinical KPIs, SQL, DAX |
+| [CRM vs Warehouse Reconciliation](https://github.com/ashishmohan-BA/business-intelligence-portfolio/tree/main/07-source-reconciliation) | Data quality, exception reporting |
+| [Marketing ROI & Multi-Touch Attribution](https://github.com/ashishmohan-BA/business-intelligence-portfolio/tree/main/05-marketing-attribution) | SQL window functions, deduplication |
+| [Dimensional Warehouse & dbt Design](https://github.com/ashishmohan-BA/business-intelligence-portfolio/tree/main/13-dimensional-model) | Star schema, model testing |
+| [Patient No-Show Risk](https://github.com/ashishmohan-BA/business-intelligence-portfolio/tree/main/03-patient-no-show) | Python, classification, model evaluation |
+| [Incremental ELT & Late Arriving Data](https://github.com/ashishmohan-BA/business-intelligence-portfolio/tree/main/14-incremental-elt) | Upserts, staging, idempotence |
 
 The portfolio includes 20 compact reproducible SQL case studies plus a real-data predictive modeling project, selected Python models, DAX examples, dashboard specifications and validation checks. The first 20 use fictional data; the AI churn project uses attributed public UCI data. No confidential employer or patient information is included. Native dashboard files and deployed cloud integrations are not claimed.
 
@@ -41,4 +41,4 @@ Healthcare business intelligence · Revenue cycle analytics · Operational perfo
 
 ## Connect
 
-[LinkedIn](https://www.linkedin.com/in/ashish-mohan8874/) · [Email](mailto:ashishmohantehd@gmail.com) · [Analytics portfolio](https://github.com/ashishmohan-BA/github.com-ashishmohan-BA)
+[LinkedIn](https://www.linkedin.com/in/ashish-mohan8874/) · [Email](mailto:ashishmohantehd@gmail.com) · [Analytics portfolio](https://github.com/ashishmohan-BA/business-intelligence-portfolio)
